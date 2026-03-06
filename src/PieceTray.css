@@ -1,0 +1,37 @@
+.piece-tray {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.piece-tray h3 {
+  margin: 0;
+  color: #333;
+}
+
+.tray-pieces {
+  display: grid;
+  grid-template-columns: repeat(6, 48px);
+  gap: 4px;
+}
+
+.tray-piece {
+  font-size: 36px;
+  cursor: grab;
+  user-select: none;
+  text-align: center;
+  padding: 4px;
+  border-radius: 6px;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  line-height: 1;
+}
+
+.tray-piece:hover {
+  background: #e8e8e8;
+}
+
+.tray-piece:active {
+  cursor: grabbing;
+}

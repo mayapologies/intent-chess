@@ -1,0 +1,193 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app h1 {
+  margin: 0 0 24px;
+  color: #1a1a1a;
+}
+
+.app-layout {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.board-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.game-status {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+  color: #444;
+  min-height: 24px;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 220px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.controls button:hover {
+  background: #f0f0f0;
+}
+
+.controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.controls button.primary {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+.controls button.primary:hover {
+  background: #1d4ed8;
+}
+
+.speed-control {
+  padding-top: 4px;
+}
+
+.speed-control label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: #555;
+}
+
+.speed-control input[type='range'] {
+  width: 100%;
+}
+
+.move-history {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.move-history h3 {
+  margin: 0 0 8px;
+  color: #333;
+}
+
+.move-list {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.move-row {
+  display: grid;
+  grid-template-columns: 30px 60px 60px;
+  gap: 4px;
+}
+
+.move-number {
+  color: #999;
+  text-align: right;
+}
+
+.move-white,
+.move-black {
+  color: #1a1a1a;
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+
+.move-active {
+  background: #dbeafe;
+  font-weight: 700;
+}
+
+.step-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.step-buttons button {
+  flex: 1;
+}
+
+/* Help tooltip */
+.help-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.help-toggle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  color: #888;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  transition: background 0.15s, color 0.15s;
+}
+
+.help-toggle:hover {
+  background: #e8e8e8;
+  color: #555;
+}
+
+.help-popover {
+  position: absolute;
+  top: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 12px 16px;
+  width: 300px;
+  z-index: 10;
+}
+
+.help-popover ul {
+  margin: 0;
+  padding: 0 0 0 18px;
+  font-size: 13px;
+  color: #444;
+  line-height: 1.7;
+}
+
+.help-popover li {
+  margin-bottom: 2px;
+}
